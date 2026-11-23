@@ -21,6 +21,7 @@ metadata:
 - Only modify the task's design document, exported previews, and the explicitly selected Penpot design area. Preserve unrelated designs.
 - Do not install tools or change configuration. Report missing tools and ask how to proceed.
 - Never treat a generated design as approved without explicit user approval.
+  - `@plan` from user means approval
 
 ## Workflow
 
