@@ -1,7 +1,7 @@
 # Setup
 
 ```bash
-curl -fsSLk https://git.lan/dev/agents/raw/branch/main/scripts/setup.sh | bash
+curl -fsSLk https://git.l.an/dev/agents/raw/branch/main/scripts/setup.sh | bash
 ```
 
 1. Install opencode
@@ -15,7 +15,7 @@ update-skills
 ```
 
 ```bash
-curl -fsSLk https://git.lan/dev/agents/raw/branch/main/scripts/update-skills.sh | bash
+curl -fsSLk https://git.l.an/dev/agents/raw/branch/main/scripts/update-skills.sh | bash
 ```
 
 ---
