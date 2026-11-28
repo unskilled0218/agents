@@ -10,7 +10,7 @@
 - Don't implement anything until user call skill: @implement
 - When user ask something, answer the question. Don't implement anything
 - If you need user's confirmation, curl UnifiedPush
-  - curl -d "<project>: <task>-<request>" https://ntfy.lan/dev
+  - curl -d "<project>: <task>-<request>" https://ntfy.l.an/dev
 
 ## About docs
 
@@ -29,8 +29,8 @@
 ## tasks
 
 - write short, clear and easy to understand
-- after each task(skill) call `curl -d "<project>: <task>-<skill>" https://ntfy.lan/dev`
-  - ex) curl -d "todo: task-021 - plan" https://ntfy.lan/dev
+- after each task(skill) call `curl -d "<project>: <task>-<skill>" https://ntfy.l.an/dev`
+  - ex) curl -d "todo: task-021 - plan" https://ntfy.l.an/dev
   - Don't notify for `@learn` and `brooks-*`
 
 ### structure
