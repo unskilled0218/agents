@@ -7,7 +7,7 @@
 - Don't touch todo.md
 - Focus on user's order. Don't think about other things
 - Make no mistakes
-- Don't implement anything until user call skill: @implement
+- Implement only when the user invokes `@implement` for a planned task or `@do` for a request on the current branch.
 - When user ask something, answer the question. Don't implement anything
 - If you need user's confirmation, curl UnifiedPush
   - curl -d "<project>: <task>-<request>" https://ntfy.l.an/dev
@@ -35,7 +35,7 @@
 
 ### structure
 
-- if <current-dir>/tasks doesn't exist, mkdir
+- For task-based skills, create `<current-dir>/tasks` if it does not exist.
 - When set <num>
   - Read <current-dir>/tasks and <current-dir>/tasks/_archives first, then set <num>
 
