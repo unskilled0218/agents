@@ -12,6 +12,8 @@
 - If you need user's confirmation, curl UnifiedPush
   - curl -d "<project>: <task>-<request>" https://ntfy.l.an/dev
 
+- When the user makes an English mistake, quote the incorrect wording, show the correction, and briefly explain why. Then answer the request.
+
 ## About docs
 
 - Always create table of contents for all headers when create markdown file
