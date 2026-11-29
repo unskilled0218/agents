@@ -10,6 +10,9 @@ mkdir -p "${target_dir}"
 cat > "${target_dir}/oc" <<'EOF'
 #!/usr/bin/env bash
 set -euo pipefail
+if [[ "$(opencode service status)" == http*://* ]] && opencode api get /api/info >/dev/null 2>&1; then
+  exec opencode --yolo "$@"
+fi
 port="$(python3 - <<'PY'
 import socket
 
