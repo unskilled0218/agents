@@ -18,6 +18,21 @@ fi
 mkdir -p "${target_dir}"
 mkdir -p "${target_dir}/_shared"
 
+config_source="${repo_dir}/opencode.jsonc"
+config_target="${config_home}/opencode/opencode.jsonc"
+if [[ ! -f "${config_source}" ]]; then
+  printf 'Missing config: %s\n' "${config_source}" >&2
+  exit 1
+fi
+if [[ "${config_source}" -ef "${config_target}" ]]; then
+  printf 'Up to date: %s\n' "${config_target}"
+elif [[ -e "${config_target}" || -L "${config_target}" ]]; then
+  printf 'Keeping existing %s. Merge settings from %s.\n' "${config_target}" "${config_source}"
+else
+  ln -sT -- "${config_source}" "${config_target}"
+  printf 'Installed: %s\n' "${config_target}"
+fi
+
 cp "${source_dir}/AGENTS.md" "${target_dir}/_shared/my-agents.md"
 
 for skill_file in "${skill_files[@]}"; do

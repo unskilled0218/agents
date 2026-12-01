@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "commands": {
+    "review-plan": {
+      "template": "Load and follow the review-plan skill. $ARGUMENTS",
+      "model": "opencode-go/glm-5.3",
+      "subagent": true
+    },
+    "review-branch": {
+      "template": "Load and follow the review-branch skill. $ARGUMENTS",
+      "model": "opencode-go/glm-5.3",
+      "subagent": true
+    },
+    "review-all": {
+      "template": "Load and follow the review-all skill. $ARGUMENTS",
+      "model": "opencode-go/glm-5.3",
+      "subagent": true
+    }
+  }
+}
