@@ -2,6 +2,11 @@
   "$schema": "https://opencode.ai/config.json",
   "model": "opencode-go/deepseek-v4.1-flash",
   "commands": {
+    "plan": {
+      "template": "Load and follow the plan skill. $ARGUMENTS",
+      "model": "opencode-go/glm-5.3",
+      "subagent": true
+    },
     "review-plan": {
       "template": "Load and follow the review-plan skill. $ARGUMENTS",
       "model": "opencode-go/glm-5.3",
