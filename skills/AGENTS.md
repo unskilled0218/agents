@@ -1,4 +1,5 @@
 - [About docs](#about-docs)
+- [Versioning](#versioning)
 - [tasks](#tasks)
   - [structure](#structure)
 
@@ -22,6 +23,16 @@
 - Create a separate guide only for a distinct workflow that readers need to follow on its own. Keep each procedure in one place and link to it elsewhere.
 - Include the prerequisites, commands, expected result, and recovery steps that matter. Leave implementation history and test results in task records.
 - When moving or removing docs, update active links and script diagnostics. Leave historical release notes unchanged.
+
+## Versioning
+
+Use [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.html) (`MAJOR.MINOR.PATCH`) for project releases. Follow the project's release process for where and when to record the version.
+
+For a stable public API, choose the highest applicable bump since the last release:
+
+- **Major** for a breaking change. Reset minor and patch to zero.
+- **Minor** for backward-compatible functionality or a public API deprecation. Reset patch to zero.
+- **Patch** for backward-compatible bug fixes.
 
 ## tasks
 
