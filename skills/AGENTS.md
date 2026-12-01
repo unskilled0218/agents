@@ -16,17 +16,12 @@
 
 ## About docs
 
-- Always create table of contents for all headers when create markdown file
-- Write files in short, simple and easy to understand
-
-- Don't break line
-- Don't use emoji
-- tab size = 2
-
-- Keep project's README.md simple. Don't create one `guide.md` for all section. Create dedicated file for each section
-  - ex
-    - docs/<something-1>.md
-    - docs/<something-2>.md
+- Prioritize development setup, verification, and releases. Keep the README short and link to the main guides.
+- Update docs when a change affects what a user, developer, or release operator needs to do. Internal refactors usually need no docs change.
+- Add instructions where readers already look. Put optional steps under an “Optional” heading and common fixes under “Troubleshooting.”
+- Create a separate guide only for a distinct workflow that readers need to follow on its own. Keep each procedure in one place and link to it elsewhere.
+- Include the prerequisites, commands, expected result, and recovery steps that matter. Leave implementation history and test results in task records.
+- When moving or removing docs, update active links and script diagnostics. Leave historical release notes unchanged.
 
 ## tasks
 
