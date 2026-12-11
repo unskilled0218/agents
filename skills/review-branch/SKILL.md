@@ -7,11 +7,11 @@ metadata:
 
 # Review
 
-- [Review](#review)
+- keep on current HEAD. Do not checkout to any other branch
 
 1. Run `@learn` first
-2. Identify all changes on the current branch relative to its base branch.
+2. Identify all changes from main branch
 3. Load and apply the `brooks-health` skill to those changes.
-4. Write the findings to `6-code-review.md` in the latest task directory. Check changes against `3-plan.md` and the approved `2-design.md` if present.
+4. Write the findings to `6-code-review.md` in the latest task directory.
 5. Do not implement fixes in this stage.
 6. Commit
