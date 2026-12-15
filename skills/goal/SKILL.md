@@ -11,8 +11,9 @@ metadata:
 2. Do not modify implementation code.
 3. Read the user's current request from `~/workdir/command.md`.
 4. Inspect the target project enough to write an goal.
-5. Create the next task directory under `<project>/tasks/` and write the plan to `1-goal.md`.
-6. Commit
+5. Create a new branch from the current HEAD. Its name must exactly match the task directory. Do not switch to main first. Do not reuse an existing branch.
+6. Create the next task directory under `<project>/tasks/` and write the plan to `1-goal.md`.
+7. Commit
 
 - Do not reuse a previous goal unless the user explicitly asks you to.
 - Create goal simple
